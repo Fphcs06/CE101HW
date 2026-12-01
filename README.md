@@ -34,13 +34,13 @@ optimized_time.c -- A single-pass implementation that reduces the
 running time.
 optimized_space.c -- An implementation that avoids the extra array
 used by the original program.
-report.pdf -- Written answers to Questions 1--5, including
+ADIDI GEORGE 230501720 CE101 ASSIGNMENT -- Written answers to Questions 1--5, including
 explanations, test results, complexity analysis, and AI-use
 disclosure.
 screenshots/ -- Screenshots showing compilation and program
 output.
 
-3. Tests
+4. Tests
 Input	Expected	Notes
 [7, 1, 5, 3, 6, 4]	5	Buy at 1, sell at 6
 [7, 6, 4, 3, 1]	0	Prices only fall
